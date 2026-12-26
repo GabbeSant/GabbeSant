@@ -5,8 +5,8 @@
 **Software Development · Backend · Cloud & DevOps**
 
 [![GitHub](https://img.shields.io/badge/GitHub-GabbeSant-181717?style=flat-square&logo=github)](https://github.com/GabbeSant)
-![Education](https://img.shields.io/badge/Education-SENAI-C8102E?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Brazil-009739?style=flat-square)
+[![Education](https://img.shields.io/badge/Education-SENAI-C8102E?style=flat-square)](https://www.sp.senai.br/)
+[![Location](https://img.shields.io/badge/Location-Brazil-009739?style=flat-square)](https://pt.wikipedia.org/wiki/Brasil)
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="420" alt="Animated illustration">
 
